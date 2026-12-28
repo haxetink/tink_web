@@ -7,7 +7,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.target == 'php' && 'ubuntu-24.04' || 'ubuntu-latest' }}
 
     strategy:
       fail-fast: false
